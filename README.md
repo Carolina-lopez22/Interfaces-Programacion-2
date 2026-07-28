@@ -38,10 +38,3 @@ java -cp ../bin edu.umg.programacion2.clase01.Main
 
 Ambos siguen el mismo patrón que el laboratorio de pagos: una lista del
 tipo interface, procesada sin conocer la clase concreta de cada elemento.
-
-## Tarea para la siguiente clase
-
-Tomar una clase del proyecto Swing de Prog 1 y agregar al menos **dos
-interfaces** que describan comportamientos que esa clase ya tiene (por
-ejemplo, si tenía `mostrar()`, crear una interface `Displayable` con ese
-método e implementarla). Subir al repositorio Git.
