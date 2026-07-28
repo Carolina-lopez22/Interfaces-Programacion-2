@@ -1,0 +1,28 @@
+package edu.umg.programacion2.clase01.ejercicios.multimedia;
+
+/**
+ * <p>
+ * Pista para reproducir(): imprime algo como
+ * "Reproduciendo video: <titulo> en <resolucion>".
+ * Pista para detener(): imprime algo como "Video detenido: <titulo>".
+ */
+public class Video implements Reproducible {
+
+	private final String titulo;
+	private final String resolucion;
+
+	public Video(String titulo, String resolucion) {
+		this.titulo = titulo;
+		this.resolucion = resolucion;
+	}
+
+	@Override
+	public void reproducir() {
+		System.out.println("Reproduciendo Video: "+this.titulo+" "+this.resolucion);
+	}//Quinto Todo completado
+
+	@Override
+	public void detener() {
+		System.out.println("Video Detenido: "+this.titulo);
+	}//Sexto Todo Completado
+}
